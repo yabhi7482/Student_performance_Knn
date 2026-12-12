@@ -3,8 +3,6 @@
 A machine learning web app that predicts a student's GPA from study habits, attendance, and activity data. The model is a **K-Nearest Neighbors (KNN) Regressor** built with scikit-learn, and the interface is built with **Streamlit**.
 
 ## Features
-
-- Interactive web UI that fits a laptop screen without scrolling
 - Predicts GPA on a 0–4 scale and shows a status badge (Excellent, Very Good, Average, Below Average, At Risk)
 - Inputs are scaled with the same `StandardScaler` used during training
 - Model and scaler are loaded once and cached for fast predictions
@@ -53,10 +51,10 @@ Student Performance dataset with student demographics, study habits, parental in
 
 | Metric | Value |
 |--------|-------|
-| MAE | _add your value_ |
-| MSE | _add your value_ |
-| R² | _add your value_ |
-| Adjusted R² | _add your value_ |
+| MAE | 0.27 |
+| MSE | 0.12 |
+| R² | 0.84 |
+| Adjusted R² | 0.84 |
 
 ## Getting Started
 
@@ -97,5 +95,4 @@ _Add a screenshot of the app here, for example:_
 **Abhishek Yadav**
 Aspiring Machine Learning Engineer
 
-- GitHub: [YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: _add your link_
+
