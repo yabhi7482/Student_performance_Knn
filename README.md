@@ -53,6 +53,7 @@ Student Performance dataset with student demographics, study habits, parental in
 |--------|-------|
 | MAE | 0.27 |
 | MSE | 0.12 |
+| RMSE | 0.35 |
 | R² | 0.84 |
 | Adjusted R² | 0.84 |
 
